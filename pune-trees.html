@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Save Pune's Trees</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      background: #fff;
+      color: #111;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 560px;
+      width: 100%;
+    }
+
+    .label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #999;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      color: #2d7a2d;
+    }
+
+    .description {
+      color: #555;
+      line-height: 1.65;
+      margin-bottom: 36px;
+    }
+
+    .deadline {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      color: #c0392b;
+      background: #fdf0ee;
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 36px;
+    }
+
+    .email-preview {
+      border: 1px solid #e8e8e8;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+
+    .email-header {
+      background: #f9f9f9;
+      border-bottom: 1px solid #e8e8e8;
+      padding: 16px 20px;
+    }
+
+    .email-field {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .email-field:last-child { margin-bottom: 0; }
+
+    .field-label {
+      color: #aaa;
+      min-width: 48px;
+      flex-shrink: 0;
+    }
+
+    .field-value {
+      color: #333;
+      word-break: break-all;
+    }
+
+    .email-body {
+      padding: 20px;
+      font-size: 14px;
+      color: #444;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+
+    .email-body::-webkit-scrollbar { width: 4px; }
+    .email-body::-webkit-scrollbar-track { background: transparent; }
+    .email-body::-webkit-scrollbar-thumb { background: #ddd; border-radius: 2px; }
+
+    .send-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 24px;
+      background: #1a1a1a;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .send-btn:hover { background: #2d7a2d; }
+    .send-btn:active { transform: scale(0.99); }
+
+    .send-btn svg {
+      flex-shrink: 0;
+    }
+
+    .footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #bbb;
+      text-align: center;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="label">Pune Riverfront Development · Tree Loss</p>
+    <h1>689 trees at risk.<br/><span>Speak up now.</span></h1>
+    <p class="description">
+      The Pune Riverfront Development project proposes felling 689 trees along the Aundh–Sangvi stretch of the Mula river. Send an objection email to the Pune Municipal Corporation's Tree Authority before the deadline.
+    </p>
+
+    <div class="deadline">⏰ Deadline: 13th March 2026</div>
+
+    <div class="email-preview">
+      <div class="email-header">
+        <div class="email-field">
+          <span class="field-label">To</span>
+          <span class="field-value">aundh@punecorporation.org, treeauthority@punecorporation.org</span>
+        </div>
+        <div class="email-field">
+          <span class="field-label">Subject</span>
+          <span class="field-value">Objection to Felling of 689 Trees – Pune Riverfront Development Project</span>
+        </div>
+      </div>
+      <div class="email-body">Dear Sir/Madam,
+
+I am writing to formally object to the proposed felling of 689 trees as part of the Pune Riverfront Development (RFD) project along the Aundh–Sangvi stretch of the Mula river.
+
+Trees are not an obstacle to development — they are essential infrastructure. The large-scale removal of mature trees and riparian habitat cannot be justified by any riverfront beautification project. These trees provide shade, prevent erosion, support biodiversity, and improve air quality for residents of Pune.
+
+I urge the Pune Municipal Corporation's Tree Authority to:
+
+1. Reject the proposal to axe 689 trees in the current project scope.
+2. Conduct an independent environmental impact assessment before any further approvals.
+3. Explore design alternatives that preserve existing trees and natural riverbank vegetation.
+
+Pune's green cover is a precious heritage. Replacing trees with concrete is not progress — it is a long-term loss for every citizen of this city.
+
+I request that my objection be recorded and that citizens be given a transparent account of the decision-making process.
+
+Thanking you,
+[Your Name]
+[Your Address / Ward]
+[Contact Number]</div>
+    </div>
+
+    <a id="mailtoBtn" class="send-btn" href="#">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+      Send Email — Opens Your Mail App
+    </a>
+
+    <p class="footer">
+      Your email app will open with the message pre-filled.<br/>
+      Edit the signature before sending.
+    </p>
+  </div>
+
+  <script>
+    const to = "aundh@punecorporation.org,treeauthority@punecorporation.org";
+    const subject = "Objection to Felling of 689 Trees – Pune Riverfront Development Project";
+    const body = `Dear Sir/Madam,
+
+I am writing to formally object to the proposed felling of 689 trees as part of the Pune Riverfront Development (RFD) project along the Aundh–Sangvi stretch of the Mula river.
+
+Trees are not an obstacle to development — they are essential infrastructure. The large-scale removal of mature trees and riparian habitat cannot be justified by any riverfront beautification project. These trees provide shade, prevent erosion, support biodiversity, and improve air quality for residents of Pune.
+
+I urge the Pune Municipal Corporation's Tree Authority to:
+
+1. Reject the proposal to axe 689 trees in the current project scope.
+2. Conduct an independent environmental impact assessment before any further approvals.
+3. Explore design alternatives that preserve existing trees and natural riverbank vegetation.
+
+Pune's green cover is a precious heritage. Replacing trees with concrete is not progress — it is a long-term loss for every citizen of this city.
+
+I request that my objection be recorded and that citizens be given a transparent account of the decision-making process.
+
+Thanking you,
+[Your Name]
+[Your Address / Ward]
+[Contact Number]`;
+
+    document.getElementById("mailtoBtn").href =
+      `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  </script>
+</body>
+</html>
